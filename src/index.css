@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, ui-serif, serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Custom Coach-inspired warm ivory, saddle leather & espresso brand ramp */
+  --color-brand-50: #faf7f2;
+  --color-brand-100: #f2ece1;
+  --color-brand-200: #ddd3c2;
+  --color-brand-500: #6b4a2d;
+  --color-brand-600: #4a321f;
+  --color-brand-700: #332114;
+  --color-brand-800: #23170f;
+
+  --color-coach-brass: #8c6239;
+  --color-coach-brass-light: #b8956a;
+
+  --animate-breathe: breathe 3s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.9;
+  }
+}
+
+.animate-breathe {
+  animation: breathe 3s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: #23170f;
+    background-color: #faf7f2;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Signature heritage espresso & antique brass accent bar */
+.coach-trim {
+  background: linear-gradient(
+    90deg,
+    #23170f 0%,
+    #4a321f 35%,
+    #8c6239 50%,
+    #4a321f 65%,
+    #23170f 100%
+  );
+}
+
+.coach-stitch-divider {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #b8956a 0px,
+    #b8956a 6px,
+    transparent 6px,
+    transparent 12px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-breathe {
+    animation: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

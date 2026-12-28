@@ -1,0 +1,6 @@
+{
+  "name": "Sephora £750 Sweepstake",
+  "description": "Simple monochrome beauty sweepstake landing page styled after luxury retail aesthetics, with an easy configurable button to redirect visitors directly to your offer link.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
