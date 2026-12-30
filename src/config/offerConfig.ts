@@ -4,10 +4,10 @@ export interface OfferConfig {
   openInNewTab: boolean;
 }
 
-export const STORAGE_KEY = 'coach_sweepstake_offer_config_v1';
+export const STORAGE_KEY = 'coach_sweepstake_offer_config_v2';
 
 export const DEFAULT_OFFER_CONFIG: OfferConfig = {
-  url: 'https://linkthem.net/?offer_id=3635&aff_id=144361',
+  url: 'https://giftclick.org/?offer_id=3634&aff_id=144361',
   buttonLabel: 'Continue to £750 Offer',
   openInNewTab: true,
 };

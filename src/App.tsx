@@ -28,7 +28,7 @@ export const OFFER_CONFIG = {
    * Default destination offer URL. You can paste your link directly here,
    * pass ?offer=https://... in the address bar, or update it from the drawer.
    */
-  offerUrl: 'https://linkthem.net/?offer_id=3635&aff_id=144361',
+  offerUrl: 'https://giftclick.org/?offer_id=3634&aff_id=144361',
   buttonText: 'Continue to £750 Offer',
   openInNewTab: true,
   steps: [
